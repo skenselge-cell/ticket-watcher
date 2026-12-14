@@ -35,6 +35,8 @@ PLAYS = [
     }, {
          "url": "https://www.piletimaailm.com/performances/130852-b-koondis",
     #   "dates": [],
+    }, {
+        "url": "https://www.piletimaailm.com/performances/135039-rahamaa",
     }
 ]
 
